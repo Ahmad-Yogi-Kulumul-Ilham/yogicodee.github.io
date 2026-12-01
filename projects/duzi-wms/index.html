@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Duzi WMS · Warehouse Management System | Ahmad Yogi Kulumul Ilham</title>
-<meta name="description" content="Duzi WMS adalah platform manajemen gudang untuk inventory, stock movement, scanning, retur, rekonsiliasi, dan operasional warehouse. Case study oleh Ahmad Yogi Kulumul Ilham.">
+<meta name="description" content="Duzi WMS adalah platform manajemen gudang untuk inventory, stock movement, scanning, retur, rekonsiliasi pesanan, prediksi stok, dan operasional warehouse. Case study oleh Ahmad Yogi Kulumul Ilham.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Ahmad Yogi Kulumul Ilham">
 <meta name="keywords" content="Ahmad Yogi Kulumul Ilham, Duzi WMS, Warehouse Management System, Fullstack Developer, Vue 3, Go, Goravel, MySQL, IT Specialist Indonesia">
@@ -16,13 +16,13 @@
 <meta property="og:locale" content="id_ID">
 <meta property="og:url" content="https://www.yogicodee.my.id/projects/duzi-wms">
 <meta property="og:title" content="Duzi WMS · Warehouse Management System | Ahmad Yogi Kulumul Ilham">
-<meta property="og:description" content="Platform manajemen gudang: inventory, stock movement, scanning, retur, rekonsiliasi, dan operasional warehouse.">
+<meta property="og:description" content="Platform manajemen gudang: inventory, stock movement, scanning, retur, rekonsiliasi pesanan, prediksi stok, dan operasional warehouse.">
 <meta property="og:image" content="https://www.yogicodee.my.id/projects/duzi-wms/duzi-wms-dashboard.jpg">
 <meta property="og:image:alt" content="Duzi WMS warehouse management dashboard">
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Duzi WMS · Warehouse Management System | Ahmad Yogi Kulumul Ilham">
-<meta name="twitter:description" content="Platform manajemen gudang: inventory, scanning, retur, rekonsiliasi, dan operasional warehouse.">
+<meta name="twitter:description" content="Platform manajemen gudang: inventory, scanning, retur, rekonsiliasi pesanan, prediksi stok, dan operasional warehouse.">
 <meta name="twitter:image" content="https://www.yogicodee.my.id/projects/duzi-wms/duzi-wms-dashboard.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -104,7 +104,7 @@
       <a class="back-link" href="/projects"><i class="fas fa-arrow-left"></i> Back to Projects</a>
       <span class="eyebrow"><i class="fas fa-warehouse"></i> Fullstack · Warehouse Management</span>
       <h1 class="page-title">Duzi WMS</h1>
-      <p class="page-lead" style="margin:0 0 22px">Duzi Warehouse Management System, a platform that centralizes inventory, stock movement, scanning, inbound/outbound, returns, reconciliation, and warehouse operations in one system.</p>
+      <p class="page-lead" style="margin:0 0 22px">Duzi Warehouse Management System, a platform that centralizes inventory, stock movement, scanning, inbound/outbound, returns, order reconciliation, stock forecasting, and team communication in one system.</p>
       <div class="pcard-tags" style="margin-bottom:26px">
         <span>Vue 3</span><span>TypeScript</span><span>Vite</span><span>Pinia</span><span>Tailwind CSS</span><span>Go</span><span>Goravel</span><span>MySQL</span><span>Docker</span><span>Nginx</span>
       </div>
@@ -113,12 +113,12 @@
 
     <div class="cs-block" data-reveal style="margin-top:60px">
       <h2><i class="fas fa-circle-info"></i> Overview</h2>
-      <p>Duzi WMS is a warehouse management platform designed to centralize inventory, stock movement, scanning, inbound and outbound goods, returns, reconciliation, and a range of operational workflows within a single system.</p>
+      <p>Duzi WMS is a warehouse management platform designed to centralize inventory, stock movement, scanning and shifts, inbound and outbound goods, returns, order reconciliation, stock forecasting, and a range of operational workflows within a single system, with built-in chat and an activity feed so the team can coordinate in the same place they work.</p>
     </div>
 
     <div class="cs-block" data-reveal>
       <h2><i class="fas fa-circle-exclamation"></i> Challenge</h2>
-      <p>Warehouse operations involve many interconnected processes: inventory, inbound, outbound, stock movement, scanning, shipment, returns, reconciliation, anomaly monitoring, purchasing, packing, and reporting. This system is designed to centralize those workflows in one operational platform so they can be tracked and managed consistently.</p>
+      <p>Warehouse operations involve many interconnected processes: inventory, inbound, outbound, stock movement, scanning, shift scheduling, shipment, returns, matching marketplace orders against what was actually scanned, restock planning, purchasing, packing, and reporting. The team also needs a shared place to coordinate day-to-day work. This system is designed to centralize those workflows in one operational platform so they can be tracked and managed consistently.</p>
     </div>
 
     <div class="cs-block" data-reveal>
@@ -126,14 +126,14 @@
       <p>Duzi WMS brings these capabilities together in one place:</p>
       <div class="pcard-tags" style="margin-top:14px">
         <span>Centralized inventory</span><span>Warehouse management</span><span>Stock movement</span><span>Scanning</span>
-        <span>Return processing</span><span>Reconciliation</span><span>Anomaly monitoring</span><span>Business workflow</span>
-        <span>Reporting</span><span>Audit trail</span>
+        <span>Shift management</span><span>Return processing</span><span>Order reconciliation</span><span>Stock forecasting</span>
+        <span>Business workflow</span><span>Team chat &amp; feed</span><span>Reporting</span><span>Audit trail</span>
       </div>
     </div>
 
     <div class="cs-block" data-reveal>
       <h2><i class="fas fa-gauge-high"></i> Operational Dashboard</h2>
-      <p>The dashboard provides operational visibility into inventory conditions, stock movement, scanning activity, outbound goods, returns, and stock indicators, including total products, categories, total stock, low-stock alerts, inventory value, inbound/outbound, scan in/out, pending out, total returns, damaged qty, and sellable qty, with trend charts and filters by period and warehouse.</p>
+      <p>The dashboard provides operational visibility into inventory conditions, stock movement, scanning activity, outbound goods, returns, and stock indicators, including total products, categories, total stock, low-stock alerts, inventory value, inbound/outbound, scan in/out, pending out, total returns, damaged qty, and sellable qty. Charts cover the daily stock in vs out trend (splitting resi-based and manual outbound), monthly outbound volume, stock composition by category, and top-10 rankings for most-stocked and most-shipped products, all filterable by period.</p>
     </div>
 
     <div class="cs-block" data-reveal>
@@ -143,6 +143,17 @@
         <span>Products</span><span>Inventory monitoring</span><span>Stock opname</span><span>Stock requests</span>
         <span>Inter-warehouse transfer</span><span>Warehouse &amp; locations</span><span>Stock mutation</span>
         <span>Inbound / Outbound</span><span>Inventory reports</span><span>Low-stock monitoring</span><span>Stock movement history</span>
+        <span>Stock forecasting</span><span>Supplies stock, SKU, PO &amp; suppliers (Perlengkapan)</span>
+      </div>
+    </div>
+
+    <div class="cs-block" data-reveal>
+      <h2><i class="fas fa-chart-line"></i> Stock Forecasting</h2>
+      <p>Prediksi Stok estimates how long current stock will last based on average daily outbound, then sorts every product into <strong>Rawan Habis</strong> (needs ordering now), <strong>Numpuk</strong> (more than 60 days of demand on hand), or <strong>Aman</strong> (no order needed yet). For each product it shows days of cover, the estimated run-out date, stock already on incoming POs, and a suggested order quantity with its reorder point.</p>
+      <p style="margin-top:12px">When stock is expected to run out before incoming goods arrive, it warns how many days the gap is and suggests a transfer from another warehouse or asking the supplier to speed up delivery. Upcoming marketplace campaigns from the campaign calendar are already factored into the demand estimate, and the page totals the capital tied up in overstocked items.</p>
+      <div class="pcard-tags" style="margin-top:14px">
+        <span>Days of cover</span><span>Run-out date</span><span>Reorder point</span><span>Suggested order qty</span>
+        <span>Incoming PO awareness</span><span>Campaign calendar</span><span>Overstock value</span>
       </div>
     </div>
 
@@ -171,16 +182,26 @@
         <span class="step">Scan Out</span><span class="arrow">→</span>
         <span class="step">Status: Selesai / Pending</span>
       </div>
-      <p>Includes scan history, resi lookup, quantity tracking, scan-in and scan-out timestamps, completed/pending status, and source/platform information.</p>
+      <p>Includes scan history, resi lookup, manual resi input, quantity tracking, scan-in and scan-out timestamps, completed/pending status, and source/platform information.</p>
+      <p style="margin-top:12px">Scanning is organized around shifts: <strong>Jadwal Shift</strong> schedules who works when, <strong>Laporan Shift</strong> reports output per shift, and the system posts a daily recap of scans made outside a scheduled shift.</p>
     </div>
 
     <div class="cs-block" data-reveal>
-      <h2><i class="fas fa-scale-balanced"></i> Return &amp; Reconciliation</h2>
-      <p>The return workflow records returned goods, product condition, damage details, sellable quantity, warehouse location, and processing status. Reconciliation and anomaly monitoring help check operational data and identify potential mismatches in warehouse processes.</p>
+      <h2><i class="fas fa-scale-balanced"></i> Order Reconciliation</h2>
+      <p>Rekonsiliasi Pesanan checks marketplace orders against what the warehouse actually scanned. Order files exported from each marketplace are imported (with a full import history), platform SKUs are mapped to internal products, and every resi is compared with its scan record, item by item.</p>
+      <p style="margin-top:12px">Each resi lands in a clear bucket: <strong>Cocok</strong> (matched), <strong>Isi Beda</strong> (scanned contents differ from the order), <strong>Belum Discan</strong> (not scanned yet), <strong>Scan Dibatalkan</strong>, <strong>SKU Belum Dipetakan</strong> (unmapped SKU), <strong>Lewat Batas Kirim</strong> (past the ship-by deadline), and <strong>scanned but not in any order</strong>. An overall match percentage, date and platform filters, manual input, and Excel export make it practical for daily checks.</p>
       <div class="pcard-tags" style="margin-top:14px">
-        <span>Scan Retur</span><span>List Retur</span><span>Return status</span><span>Product condition</span>
-        <span>Damage detail</span><span>Sellable qty</span><span>Dashboard Rekonsiliasi</span><span>Upload Data Resi</span>
-        <span>Anomali Gudang</span><span>Anomali Admin Resi</span><span>Riwayat Upload</span>
+        <span>Import Pesanan</span><span>Riwayat Import</span><span>Pemetaan SKU</span><span>Match rate</span>
+        <span>Mismatch detection</span><span>Ship-by deadline</span><span>Excel export</span>
+      </div>
+    </div>
+
+    <div class="cs-block" data-reveal>
+      <h2><i class="fas fa-rotate-left"></i> Returns &amp; Claims</h2>
+      <p>The return workflow records returned goods, product condition, damage details, sellable quantity, warehouse location, and processing status, with claims handled in the same module. A daily return recap (resi count, total qty, sellable vs damaged) is posted to the feed automatically.</p>
+      <div class="pcard-tags" style="margin-top:14px">
+        <span>Scan Retur</span><span>List Retur</span><span>Klaim</span><span>Master Retur</span>
+        <span>Return status</span><span>Product condition</span><span>Damage detail</span><span>Sellable qty</span>
       </div>
     </div>
 
@@ -194,14 +215,26 @@
     </div>
 
     <div class="cs-block" data-reveal>
+      <h2><i class="fas fa-comments"></i> Team Collaboration</h2>
+      <p>Communication is built into the WMS, so the warehouse team doesn't need a separate messaging app. <strong>Chat</strong> has an all-users group plus direct conversations, with mentions, emoji reactions, image and file attachments, read receipts, and message deletion.</p>
+      <p style="margin-top:12px">The <strong>Feed</strong> is a shared timeline where users post updates with photos or recaps, react, and comment. The system also publishes automatic posts there, such as low-stock alerts, the daily return recap, and scans made outside a shift, so important signals reach everyone without anyone having to check a report.</p>
+      <div class="pcard-tags" style="margin-top:14px">
+        <span>Group &amp; direct chat</span><span>Mentions</span><span>Reactions</span><span>Attachments</span>
+        <span>Read receipts</span><span>Activity feed</span><span>Automated system posts</span><span>Comments</span>
+      </div>
+    </div>
+
+    <div class="cs-block" data-reveal>
       <h2><i class="fas fa-layer-group"></i> Main Modules</h2>
       <div class="modmap">
-        <div class="mg"><h3>Gudang</h3><div class="pcard-tags"><span>Dashboard</span><span>Produk</span><span>Inventori</span><span>Stock Opname</span><span>Pengajuan Stok</span><span>Transfer Gudang</span><span>Barang Masuk</span><span>Barang Keluar</span><span>Gudang &amp; Lokasi</span><span>Mutasi Stok</span><span>Laporan Persediaan</span></div></div>
-        <div class="mg"><h3>Scan Operasional</h3><div class="pcard-tags"><span>Scan In</span><span>Scan Out</span><span>List Scan</span><span>Cari Resi</span></div></div>
-        <div class="mg"><h3>Monitoring</h3><div class="pcard-tags"><span>Dashboard Rekonsiliasi</span><span>Upload Data Resi</span><span>Anomali Gudang</span><span>Anomali Admin Resi</span><span>Riwayat Upload</span></div></div>
-        <div class="mg"><h3>Return &amp; Claim</h3><div class="pcard-tags"><span>Scan Retur</span><span>List Retur</span><span>Klaim</span></div></div>
+        <div class="mg"><h3>Gudang</h3><div class="pcard-tags"><span>Dashboard</span><span>Produk</span><span>Inventori</span><span>Stock Opname</span><span>Pengajuan Stok</span><span>Transfer Gudang</span><span>Barang Masuk</span><span>Barang Keluar</span><span>Gudang &amp; Lokasi</span><span>Mutasi Stok</span><span>Laporan Persediaan</span><span>Prediksi Stok</span></div></div>
+        <div class="mg"><h3>Perlengkapan</h3><div class="pcard-tags"><span>Stok Perlengkapan</span><span>PO Perlengkapan</span><span>SKU Perlengkapan</span><span>Supplier Perlengkapan</span></div></div>
+        <div class="mg"><h3>Scan Operasional</h3><div class="pcard-tags"><span>Scan In</span><span>Scan Out</span><span>List Scan</span><span>Jadwal Shift</span><span>Laporan Shift</span><span>Cari Resi</span><span>Resi Manual</span></div></div>
+        <div class="mg"><h3>Rekonsiliasi Pesanan</h3><div class="pcard-tags"><span>Rekonsiliasi</span><span>Import Pesanan</span><span>Riwayat Import</span><span>Pemetaan SKU</span></div></div>
+        <div class="mg"><h3>Retur &amp; Klaim</h3><div class="pcard-tags"><span>Scan Retur</span><span>List Retur</span><span>Klaim</span><span>Master Retur</span></div></div>
         <div class="mg"><h3>Bisnis</h3><div class="pcard-tags"><span>Toko Pengirim</span><span>PO ke Supplier</span><span>Pengajuan Packing</span><span>Persetujuan Tempo</span><span>Portal Reseller</span><span>Harga &amp; HPP</span></div></div>
-        <div class="mg"><h3>Pelaporan &amp; Master</h3><div class="pcard-tags"><span>Laporan</span><span>Audit Log</span><span>Master Packer</span></div></div>
+        <div class="mg"><h3>Laporan &amp; Master</h3><div class="pcard-tags"><span>Laporan</span><span>Audit Log</span><span>Master Packer</span></div></div>
+        <div class="mg"><h3>Kolaborasi</h3><div class="pcard-tags"><span>Chat</span><span>Feed</span></div></div>
       </div>
     </div>
 
@@ -230,8 +263,11 @@
         <li>Backend and API development with business logic.</li>
         <li>Database design and inventory / warehouse data structures.</li>
         <li>Inventory, warehouse, and stock-movement workflows.</li>
-        <li>Scanning workflow (scan in / out, status, packer, quantity, timestamps).</li>
-        <li>Return workflow and reconciliation / anomaly monitoring.</li>
+        <li>Scanning workflow (scan in / out, status, packer, quantity, timestamps) and shift scheduling.</li>
+        <li>Order reconciliation against imported marketplace orders, including SKU mapping.</li>
+        <li>Stock forecasting with campaign-aware reorder suggestions.</li>
+        <li>Return and claim workflow.</li>
+        <li>In-app chat and activity feed with automated system posts.</li>
         <li>Reporting and audit-log traceability.</li>
         <li>Debugging, optimization, deployment, and production support.</li>
       </ul>
@@ -242,9 +278,10 @@
       <p>More than a simple CRUD app. The system covers interconnected warehouse operations:</p>
       <div class="pcard-tags" style="margin-top:14px">
         <span>Warehouse workflow</span><span>Inventory management</span><span>Stock movement</span><span>Scanning workflow</span>
-        <span>Inbound / outbound</span><span>Return processing</span><span>Reconciliation</span><span>Anomaly monitoring</span>
+        <span>Inbound / outbound</span><span>Return processing</span><span>Order reconciliation</span><span>Stock forecasting</span>
         <span>Business workflow</span><span>Reporting</span><span>Audit trail</span><span>Large data tables</span>
         <span>Search &amp; filtering</span><span>Date-range filtering</span><span>Operational dashboard</span><span>Status tracking</span>
+        <span>Excel import / export</span><span>In-app chat &amp; feed</span><span>Automated notifications</span>
       </div>
     </div>
 
@@ -264,7 +301,7 @@
 
     <div class="cs-block" data-reveal style="margin-top:60px">
       <h2><i class="fas fa-award"></i> Outcome</h2>
-      <p>Duzi WMS centralizes warehouse workflows (inventory, stock movement, scanning, returns, reconciliation, and business operations) into one platform, with reporting and an audit log that support traceability of activity and changes across the system.</p>
+      <p>Duzi WMS centralizes warehouse workflows (inventory, stock movement, scanning and shifts, returns, order reconciliation, stock forecasting, and business operations) into one platform. Built-in chat and an activity feed keep the team coordinated, while reporting and an audit log support traceability of activity and changes across the system.</p>
     </div>
 
     <div class="cta-band" style="margin-top:70px">
