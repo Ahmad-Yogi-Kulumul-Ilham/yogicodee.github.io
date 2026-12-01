@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Duzi Official Store · E-Commerce Platform | Ahmad Yogi Kulumul Ilham</title>
+<meta name="description" content="Duzi Official Store adalah toko online resmi Duzi: katalog produk, keranjang, checkout, pembayaran online Xendit, ongkir RajaOngkir, dan panel admin untuk mengelola toko. Case study oleh Ahmad Yogi Kulumul Ilham.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Ahmad Yogi Kulumul Ilham">
+<meta name="keywords" content="Ahmad Yogi Kulumul Ilham, Duzi Official Store, E-Commerce, Online Store, Toko Online, Fullstack Developer, Vue 3, Go, Goravel, MySQL, IT Specialist Indonesia">
+<link rel="canonical" href="https://www.yogicodee.my.id/projects/duzi-store">
+<meta name="theme-color" content="#f5a623">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ahmad Yogi Kulumul Ilham">
+<meta property="og:locale" content="id_ID">
+<meta property="og:url" content="https://www.yogicodee.my.id/projects/duzi-store">
+<meta property="og:title" content="Duzi Official Store · E-Commerce Platform | Ahmad Yogi Kulumul Ilham">
+<meta property="og:description" content="Duzi Official Store adalah toko online resmi Duzi: katalog produk, keranjang, checkout, pembayaran online Xendit, ongkir RajaOngkir, dan panel admin untuk mengelola toko.">
+<meta property="og:image" content="https://www.yogicodee.my.id/projects/duzi-store/duzi-store-home.jpg">
+<meta property="og:image:alt" content="Duzi Official Store homepage">
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Duzi Official Store · E-Commerce Platform | Ahmad Yogi Kulumul Ilham">
+<meta name="twitter:description" content="Duzi Official Store adalah toko online resmi Duzi: katalog produk, keranjang, checkout, pembayaran online Xendit, ongkir RajaOngkir, dan panel admin untuk mengelola toko.">
+<meta name="twitter:image" content="https://www.yogicodee.my.id/projects/duzi-store/duzi-store-home.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/animations.css">
+<style>
+/* scoped case-study helpers (reuse shared tokens) */
+.cs-arch{display:grid;gap:10px;margin-top:6px}
+.cs-arch>div{display:grid;grid-template-columns:180px 1fr;gap:14px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--border)}
+.cs-arch>div:last-child{border-bottom:none}
+.cs-arch-k{font-weight:700;font-size:13px;color:var(--accent);letter-spacing:.02em}
+.cs-arch-v{color:var(--text-soft);font-size:14.5px}
+.cs-flow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:8px}
+.cs-flow .step{background:var(--tag-bg);border:1px solid var(--border);border-radius:10px;padding:9px 14px;
+  font-size:13px;font-weight:600;white-space:nowrap}
+.cs-flow .arrow{color:var(--accent);font-weight:800}
+.modmap{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:6px}
+.modmap .mg{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px 20px}
+.modmap .mg h3{margin:0 0 10px;font-size:14px;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+.modmap .mg .pcard-tags{margin:0}
+.cs-shots{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:6px}
+.cs-shots figure{margin:0}
+.cs-shots img{width:100%;border-radius:14px;border:1px solid var(--border);cursor:zoom-in;
+  aspect-ratio:16/10;object-fit:cover;object-position:center top;transition:transform .4s var(--ease),box-shadow .4s}
+.cs-shots img:hover{transform:scale(1.02);box-shadow:var(--shadow-sm)}
+.cs-shots figcaption{margin-top:8px;font-size:12.5px;color:var(--text-dim);text-align:center}
+@media(max-width:768px){.cs-arch>div{grid-template-columns:1fr;gap:4px}.modmap,.cs-shots{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body id="top">
+
+<div class="preloader" data-preloader aria-hidden="true">
+  <div class="pl-inner"><span class="pl-dot"></span>Yogi</div>
+  <div class="pl-bar"><span></span></div>
+</div>
+
+<div class="bg-mesh" aria-hidden="true"></div>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="cursor-glow" data-cursor-glow aria-hidden="true"></div>
+<div class="scroll-progress" data-progress aria-hidden="true"></div>
+
+<nav class="site-nav" data-nav>
+  <div class="nav-inner">
+    <a href="/" class="brand"><span class="dot"></span>Yogi</a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/resume">Resume</a></li>
+      <li><a href="/projects" class="active">Projects</a></li>
+      <li><a href="/contact">Contact</a></li>
+      <li><a href="/blog">Blog</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" data-theme-toggle type="button"></button>
+      <button class="nav-toggle" data-menu-toggle type="button" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+    </div>
+  </div>
+</nav>
+
+<div class="menu-overlay" data-menu-overlay></div>
+<aside class="mobile-menu" data-menu>
+  <button class="menu-close" data-menu-close aria-label="Close menu"><i class="fas fa-times"></i></button>
+  <a href="/">Home</a>
+  <a href="/resume">Resume</a>
+  <a href="/projects">Projects</a>
+  <a href="/contact">Contact</a>
+  <a href="/blog">Blog</a>
+</aside>
+
+<div class="container">
+  <section class="section" style="padding:70px 0 40px">
+    <div class="page-enter">
+      <a class="back-link" href="/projects"><i class="fas fa-arrow-left"></i> Back to Projects</a>
+      <span class="eyebrow"><i class="fas fa-store"></i> Fullstack · E-Commerce</span>
+      <h1 class="page-title">Duzi Official Store</h1>
+      <p class="page-lead" style="margin:0 0 22px">The official online store for Duzi health and beauty products, with a customer storefront, online payment, live shipping rates, and an admin panel that lets the team run the shop without touching code.</p>
+      <div class="pcard-tags" style="margin-bottom:26px">
+        <span>Vue 3</span><span>TypeScript</span><span>Vite</span><span>Pinia</span><span>Tailwind CSS</span><span>Go</span><span>Goravel</span><span>MySQL</span><span>Xendit</span><span>RajaOngkir</span><span>Docker</span><span>Nginx</span>
+      </div>
+      <img class="cs-hero-img" src="/projects/duzi-store/duzi-store-home.jpg" alt="Duzi Official Store homepage with hero banner slider and navigation" loading="lazy">
+      <div class="pcard-actions" style="margin-top:18px">
+        <a class="pcard-link primary" href="https://duzigroup.id" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Visit Live Site</a>
+      </div>
+    </div>
+
+    <div class="cs-block" data-reveal style="margin-top:60px">
+      <h2><i class="fas fa-circle-info"></i> Overview</h2>
+      <p>Duzi Official Store is the brand's own e-commerce channel, live at <strong>duzigroup.id</strong>. Customers browse products by brand and category, add them to a cart, see shipping rates from the couriers the store works with, and pay online. Behind it, an admin panel called <strong>Operasional Duzi</strong> covers orders, products, inventory, customers, promotions, and the content of the storefront itself.</p>
+    </div>
+
+    <div class="cs-block" data-reveal>
+      <h2><i class="fas fa-circle-exclamation"></i> Challenge</h2>
+      <p>Selling only through marketplaces means the brand does not own its storefront, its customer data, or the way products are presented. Duzi needed a store of its own that is fast for shoppers, handles variants, discounts, shipping costs, and payment confirmation automatically, and that the marketing team can update daily (banners, featured brands, landing sections) without waiting for a developer.</p>
+    </div>
+
+    <div class="cs-block" data-reveal>
+      <h2><i class="fas fa-lightbulb"></i> Solution</h2>
+      <p>One platform with two sides, a storefront for customers and an admin panel for the team:</p>
+      <div class="pcard-tags" style="margin-top:14px">
+        <span>Product catalog &amp; variants</span><span>Brands &amp; collections</span><span>Cart &amp; checkout</span><span>Online payment (Xendit)</span>
+        <span>Live shipping rates (RajaOngkir)</span><span>Customer accounts</span><span>Order history</span><span>Favorites</span>
+        <span>Promotions</span><span>Banner &amp; hero manager</span><span>Page builder</span><span>Inventory</span>
+        <span>Dark mode</span><span>Multi-language UI</span><span>WhatsApp support</span>
+      </div>
+    </div>
+
+    <div class="cs-block" data-reveal>
+      <h2><i class="fas fa-bag-shopping"></i> Storefront</h2>
+      <p>The homepage opens with a hero slider, followed by <strong>Brand Pilihan</strong> (featured brands), <strong>Kategori Produk</strong>, a <strong>Terlaris</strong> (best sellers) row, and collection banners that each lead into their own product row. Product cards show the discount badge, size or variant count, price with the original price struck through, rating, and units sold, with an add-to-cart button on every card.</p>
+      <p style="margin-top:12px">The header keeps search, language switch, dark mode, account, and cart within reach, and stays visible while scrolling. Supporting pages cover terms, privacy policy, FAQ, the company story, and health articles. A WhatsApp button connects shoppers to customer service from any page.</p>
+    </div>
+
+    <div class="cs-block" data-reveal>
+      <h2><i class="fas fa-credit-card"></i> Checkout, Shipping &amp; Payment</h2>
+      <p>Checkout pulls shipping costs for the buyer's address and settles payment without manual confirmation:</p>
+      <div class="cs-flow" style="margin:10px 0 14px">
+        <span class="step">Cart</span><span class="arrow">→</span>
+        <span class="step">Address</span><span class="arrow">→</span>
+        <span class="step">Courier &amp; Rate</span><span class="arrow">→</span>
+        <span class="step">Payment</span><span class="arrow">→</span>
+        <span class="step">Order Paid</span>
+      </div>
+      <div class="cs-arch">
+        <div><span class="cs-arch-k">Shipping</span><span class="cs-arch-v">Rates from RajaOngkir · Admin chooses which couriers appear at checkout (JNE, J&amp;T, SiCepat, Lion Parcel, SAP Express, ID Express, SPX, and more)</span></div>
+        <div><span class="cs-arch-k">Online payment</span><span class="cs-arch-v">Xendit · QRIS, virtual account, and e-wallet · Order is marked paid automatically · Configurable service fee</span></div>
+        <div><span class="cs-arch-k">Bank transfer</span><span class="cs-arch-v">Optional fallback, offered at checkout only when online payment is off and the account details are filled in</span></div>
+      </div>
+    </div>
+
+    <div class="cs-block" data-reveal>
+      <h2><i class="fas fa-sliders"></i> Admin Panel</h2>
+      <p><strong>Operasional Duzi</strong> is where the team runs the store day to day. Products are listed with their collection, price, stock, and status, can be searched and filtered by status, collection, and stock level, exported, and published or pulled from the storefront with one click.</p>
+      <p style="margin-top:12px">Storefront content is managed from the same panel. <strong>Banner / Hero</strong> controls the homepage slides: order, active state, a separate image for mobile, duplication, and slide settings such as duration and transition. Collection banners and featured brands have their own screens, and a <strong>Page Builder</strong> arranges the sections of the page.</p>
+    </div>
+
+    <div class="cs-block" data-reveal>
+      <h2><i class="fas fa-layer-group"></i> Main Modules</h2>
+      <div class="modmap">
+        <div class="mg"><h3>Storefront</h3><div class="pcard-tags"><span>Beranda</span><span>Brand Pilihan</span><span>Kategori Produk</span><span>Terlaris</span><span>Terbaru</span><span>Promo</span><span>Pencarian</span></div></div>
+        <div class="mg"><h3>Belanja</h3><div class="pcard-tags"><span>Keranjang</span><span>Checkout</span><span>Ongkir</span><span>Bayar Online</span><span>Transfer Bank</span></div></div>
+        <div class="mg"><h3>Akun Pelanggan</h3><div class="pcard-tags"><span>Akun</span><span>Riwayat Pesanan</span><span>Favorit</span></div></div>
+        <div class="mg"><h3>Konten</h3><div class="pcard-tags"><span>Artikel Kesehatan</span><span>Tanya Jawab</span><span>Tentang Kami</span><span>Syarat &amp; Ketentuan</span><span>Kebijakan Privasi</span></div></div>
+        <div class="mg"><h3>Admin · Penjualan</h3><div class="pcard-tags"><span>Dasbor</span><span>Pesanan</span><span>Pelanggan</span><span>Promosi</span></div></div>
+        <div class="mg"><h3>Admin · Katalog</h3><div class="pcard-tags"><span>Produk</span><span>Kategori</span><span>Inventori</span></div></div>
+        <div class="mg"><h3>Admin · Tampilan</h3><div class="pcard-tags"><span>Hero</span><span>Banner Koleksi</span><span>Brand Pilihan</span><span>Page Builder</span></div></div>
+        <div class="mg"><h3>Admin · Sistem</h3><div class="pcard-tags"><span>Pengaturan</span><span>Ekspedisi</span><span>Pembayaran</span><span>Pengguna</span></div></div>
+      </div>
+    </div>
+
+    <div class="cs-block" data-reveal>
+      <h2><i class="fas fa-sitemap"></i> Technical Architecture</h2>
+      <div class="cs-flow" style="margin-bottom:18px">
+        <span class="step">Frontend</span><span class="arrow">→</span>
+        <span class="step">Backend / API</span><span class="arrow">→</span>
+        <span class="step">Business Logic</span><span class="arrow">→</span>
+        <span class="step">Database</span>
+      </div>
+      <div class="cs-arch">
+        <div><span class="cs-arch-k">Frontend</span><span class="cs-arch-v">Vue 3 · TypeScript · Vite · Pinia · Tailwind CSS</span></div>
+        <div><span class="cs-arch-k">Backend / API</span><span class="cs-arch-v">Go · Goravel</span></div>
+        <div><span class="cs-arch-k">Database</span><span class="cs-arch-v">MySQL</span></div>
+        <div><span class="cs-arch-k">Integrations</span><span class="cs-arch-v">Xendit (payment) · RajaOngkir (shipping rates) · WhatsApp</span></div>
+        <div><span class="cs-arch-k">Infrastructure</span><span class="cs-arch-v">Docker · Docker Compose · Nginx · VPS</span></div>
+      </div>
+    </div>
+
+    <div class="cs-block" data-reveal>
+      <h2><i class="fas fa-user-gear"></i> My Role</h2>
+      <p><strong>Fullstack Developer / Software Engineer</strong>, building both the storefront and the admin panel, from frontend and backend to database and deployment.</p>
+      <ul style="margin:14px 0 0;padding-left:20px;color:var(--text-soft);line-height:1.9;font-size:14.5px">
+        <li>Storefront development (homepage, catalog, cart, checkout, customer account).</li>
+        <li>Admin panel development (orders, products, inventory, customers, promotions).</li>
+        <li>Content tools: banner and hero manager, featured brands, page builder.</li>
+        <li>Backend and API development with business logic.</li>
+        <li>Payment integration with Xendit and shipping rates with RajaOngkir.</li>
+        <li>Dark mode, language switch, and responsive layout with separate mobile banners.</li>
+        <li>SEO, security headers, deployment, and production support.</li>
+      </ul>
+    </div>
+
+    <div class="cs-block" data-reveal>
+      <h2><i class="fas fa-gears"></i> Engineering Highlights</h2>
+      <p>More than a product listing. The store handles the full path from browsing to a paid order, plus the tools to manage it:</p>
+      <div class="pcard-tags" style="margin-top:14px">
+        <span>Payment gateway integration</span><span>Automatic payment status</span><span>Shipping rate API</span><span>Configurable couriers</span>
+        <span>Product variants</span><span>Publish / unpublish flow</span><span>Slide ordering</span><span>Mobile-specific banners</span>
+        <span>Page builder</span><span>Theme without flash on load</span><span>Internationalization</span><span>SEO meta per page</span>
+        <span>Security headers</span><span>Product export</span>
+      </div>
+    </div>
+
+    <div data-reveal style="margin-top:60px">
+      <div class="section-head" style="text-align:left;margin:0 0 22px;max-width:none">
+        <h2 class="section-title" style="font-size:26px"><i class="fas fa-images" style="color:var(--accent)"></i> Screens</h2>
+        <p class="section-sub" style="margin-top:6px">Storefront and admin panel of the live store.</p>
+      </div>
+      <div class="cs-shots" data-stagger>
+        <figure><img src="/projects/duzi-store/duzi-store-home.jpg" alt="Duzi Official Store homepage with hero banner slider" loading="lazy" data-zoom><figcaption>Storefront · homepage hero</figcaption></figure>
+        <figure><img src="/projects/duzi-store/duzi-store-catalog.jpg" alt="Duzi Official Store featured brands, product categories, and best sellers" loading="lazy" data-zoom><figcaption>Storefront · brands, categories &amp; best sellers</figcaption></figure>
+        <figure><img src="/projects/duzi-store/duzi-store-collection.jpg" alt="Duzi Official Store collection banner with product cards" loading="lazy" data-zoom><figcaption>Storefront · collection banner &amp; products</figcaption></figure>
+        <figure><img src="/projects/duzi-store/duzi-store-admin-products.jpg" alt="Duzi admin panel product list with filters, stock, and status" loading="lazy" data-zoom><figcaption>Admin · products</figcaption></figure>
+        <figure><img src="/projects/duzi-store/duzi-store-admin-banners.jpg" alt="Duzi admin panel banner and hero slide manager" loading="lazy" data-zoom><figcaption>Admin · banner &amp; hero manager</figcaption></figure>
+        <figure><img src="/projects/duzi-store/duzi-store-admin-settings.jpg" alt="Duzi admin panel settings for couriers and online payment" loading="lazy" data-zoom><figcaption>Admin · couriers &amp; payment settings</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="cs-block" data-reveal style="margin-top:60px">
+      <h2><i class="fas fa-award"></i> Outcome</h2>
+      <p>Duzi now sells through its own store at duzigroup.id. Shoppers get a fast catalog with live shipping rates and online payment, and the team manages products, stock, orders, promotions, and storefront content from one admin panel.</p>
+    </div>
+
+    <div class="cta-band" style="margin-top:70px">
+      <div class="cs-block" style="display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin:0">
+        <div><strong style="font-size:18px">Need an online store?</strong><p style="margin-top:6px">Let's build it together.</p></div>
+        <a class="btn btn-primary" href="/contact" data-magnetic><i class="fas fa-paper-plane"></i> Start Project</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom" style="border-top:none">
+      <span>© 2026 Yogi Ilham. All rights reserved.</span>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/in/ahmad-yogi/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/ahmad-yogi-kulumul-ilham/" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://instagram.com/yogi_ilham02" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" data-totop aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+<div class="lightbox" data-lightbox><img alt="Enlarged view"></div>
+
+<script src="/assets/app.js" defer></script>
+<script src="/assets/animations.js" defer></script>
+</body>
+</html>
