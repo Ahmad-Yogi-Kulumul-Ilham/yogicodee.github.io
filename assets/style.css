@@ -74,9 +74,8 @@ body{
 .bg-mesh{
   position:fixed;inset:-30%;z-index:-3;pointer-events:none;
   background:
-    radial-gradient(circle at 18% 28%, rgba(255,170,60,.28), transparent 45%),
-    radial-gradient(circle at 82% 18%, rgba(255,90,90,.20), transparent 45%),
-    radial-gradient(circle at 60% 82%, rgba(90,200,210,.20), transparent 45%);
+    radial-gradient(circle at 20% 24%, rgba(255,170,60,.22), transparent 45%),
+    radial-gradient(circle at 78% 78%, rgba(255,140,40,.10), transparent 45%);
   filter:blur(90px);
   animation:meshMove 28s ease-in-out infinite alternate;
 }
@@ -85,14 +84,12 @@ body{
 
 .bg-grid{
   position:fixed;inset:0;z-index:-2;pointer-events:none;
-  background-image:
-    linear-gradient(var(--border) 1px,transparent 1px),
-    linear-gradient(90deg,var(--border) 1px,transparent 1px);
-  background-size:64px 64px;
-  -webkit-mask-image:radial-gradient(circle at 50% 30%,#000,transparent 75%);
-          mask-image:radial-gradient(circle at 50% 30%,#000,transparent 75%);
-  opacity:.5;
+  /* fine film grain instead of grid lines */
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size:220px 220px;
+  opacity:.16;
 }
+:root[data-theme="light"] .bg-grid{opacity:.12}
 
 /* mouse-follow glow (desktop only, toggled by JS) */
 .cursor-glow{

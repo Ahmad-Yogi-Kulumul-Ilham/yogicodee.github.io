@@ -136,24 +136,6 @@
     io.observe(f);
   })();
 
-  /* ---------- HERO PARTICLES ---------- */
-  (function particles() {
-    if (reduceMotion || !canHover) return;
-    var hero = document.querySelector(".hero");
-    if (!hero) return;
-    for (var i = 0; i < 14; i++) {
-      var p = document.createElement("span");
-      p.className = "particle";
-      var size = 3 + Math.random() * 5;
-      p.style.width = p.style.height = size.toFixed(1) + "px";
-      p.style.left = (Math.random() * 100).toFixed(2) + "%";
-      p.style.top = (55 + Math.random() * 45).toFixed(2) + "%";
-      p.style.animationDuration = (7 + Math.random() * 8).toFixed(1) + "s";
-      p.style.animationDelay = (Math.random() * 8).toFixed(1) + "s";
-      hero.appendChild(p);
-    }
-  })();
-
   /* ---------- THEME TOGGLE SPIN ---------- */
   (function themeSpin() {
     document.querySelectorAll("[data-theme-toggle]").forEach(function (b) {
