@@ -43,6 +43,9 @@
 .cs-arch-k{font-weight:700;font-size:13px;color:var(--accent);letter-spacing:.02em}
 .cs-arch-v{color:var(--text-soft);font-size:14.5px}
 @media(max-width:640px){.cs-arch>div{grid-template-columns:1fr;gap:4px}}
+.cs-gallery.cs-mobile{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+@media(max-width:900px){.cs-gallery.cs-mobile{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:520px){.cs-gallery.cs-mobile{grid-template-columns:repeat(2,1fr);gap:12px}}
 </style>
 </head>
 
@@ -93,9 +96,12 @@
       <h1 class="page-title">Duzi CRM</h1>
       <p class="page-lead" style="margin:0 0 22px">A fullstack CRM and customer engagement platform that unifies customer management, sales activities, WhatsApp conversations, campaigns, broadcasts, automation, and AI-assisted communication in one workspace.</p>
       <div class="pcard-tags" style="margin-bottom:26px">
-        <span>Vue 3</span><span>TypeScript</span><span>Go</span><span>Goravel</span><span>MySQL</span><span>Node.js</span><span>WhatsApp</span><span>Docker</span>
+        <span>Vue 3</span><span>TypeScript</span><span>Go</span><span>Goravel</span><span>MySQL</span><span>Node.js</span><span>WhatsApp</span><span>Docker</span><span>Kotlin</span><span>Android</span>
       </div>
       <img class="cs-hero-img" src="/projects/duzi-crm/duzi-inbox.jpg" alt="Duzi CRM WhatsApp inbox" loading="lazy">
+      <div class="pcard-actions" style="margin-top:18px">
+        <a class="pcard-link primary" href="https://play.google.com/store/apps/details?id=live.duzi.crm" target="_blank" rel="noopener"><i class="fab fa-google-play"></i> Get it on Google Play</a>
+      </div>
     </div>
 
     <div class="cs-block" data-reveal style="margin-top:60px">
@@ -106,6 +112,16 @@
     <div class="cs-block" data-reveal>
       <h2><i class="fas fa-lightbulb"></i> Solution</h2>
       <p>A modular CRM platform that combines customer management, sales workflows, WhatsApp communication, automation, and AI capabilities into a single unified workspace, from lead capture and pipeline tracking to broadcast messaging and AI-assisted replies.</p>
+    </div>
+
+    <div class="cs-block" data-reveal>
+      <h2><i class="fas fa-mobile-screen-button"></i> Mobile App (Android)</h2>
+      <p>The CRM also ships as a native Android app, built with <strong>Kotlin</strong> and published on Google Play as <strong>AKM CRM (Customer &amp; Sales)</strong>. It talks to the same backend as the web workspace, so sales and customer service teams can keep working from their phones.</p>
+      <p style="margin-top:12px">The app covers the shared WhatsApp inbox with labels and AI reply suggestions, incoming WhatsApp calls answered inside the app with notifications, broadcasts created in three steps (recipients, content, preview and send), the AI knowledge base, customer records with order history and lifecycle, and analytics for message delivery and sales from chat.</p>
+      <div class="pcard-tags" style="margin-top:14px">
+        <span>Shared inbox</span><span>AI reply suggestions</span><span>WhatsApp calls</span><span>Push notifications</span>
+        <span>Broadcasts</span><span>Knowledge base</span><span>Customers</span><span>Messaging analytics</span><span>Sales from chat</span>
+      </div>
     </div>
 
     <div class="cs-block" data-reveal>
@@ -131,6 +147,7 @@
         <div><span class="cs-arch-k">Frontend</span><span class="cs-arch-v">Vue 3 · TypeScript · Vite · Pinia · Tailwind CSS</span></div>
         <div><span class="cs-arch-k">Backend</span><span class="cs-arch-v">Go · Goravel</span></div>
         <div><span class="cs-arch-k">Database</span><span class="cs-arch-v">MySQL</span></div>
+        <div><span class="cs-arch-k">Mobile</span><span class="cs-arch-v">Kotlin · Android</span></div>
         <div><span class="cs-arch-k">WhatsApp Service</span><span class="cs-arch-v">Node.js · whatsapp-web.js · Puppeteer</span></div>
         <div><span class="cs-arch-k">Infrastructure</span><span class="cs-arch-v">Docker · Docker Compose · Nginx · VPS</span></div>
       </div>
@@ -154,6 +171,25 @@
         <img src="/projects/duzi-crm/duzi-login.jpg" alt="Duzi CRM login and dashboard preview" loading="lazy" data-zoom>
         <img src="/projects/duzi-crm/duzi-agent.jpg" alt="Duzi CRM AI Agent configuration" loading="lazy" data-zoom>
         <img src="/projects/duzi-crm/duzi-providers.jpg" alt="Duzi CRM AI Providers" loading="lazy" data-zoom>
+      </div>
+    </div>
+
+    <div data-reveal style="margin-top:60px">
+      <div class="section-head" style="text-align:left;margin:0 0 22px;max-width:none">
+        <h2 class="section-title" style="font-size:26px"><i class="fas fa-mobile-screen-button" style="color:var(--accent)"></i> Mobile Screens</h2>
+        <p class="section-sub" style="margin-top:6px">Android app store listing screens, shown with sample data.</p>
+      </div>
+      <div class="cs-gallery cs-mobile" data-stagger>
+        <img src="/projects/duzi-crm/duzi-crm-mobile-inbox.jpg" alt="Duzi CRM Android app: Shared inbox" loading="lazy" data-zoom>
+        <img src="/projects/duzi-crm/duzi-crm-mobile-chat.jpg" alt="Duzi CRM Android app: Chat with AI reply suggestions" loading="lazy" data-zoom>
+        <img src="/projects/duzi-crm/duzi-crm-mobile-call.jpg" alt="Duzi CRM Android app: Incoming WhatsApp call" loading="lazy" data-zoom>
+        <img src="/projects/duzi-crm/duzi-crm-mobile-broadcast.jpg" alt="Duzi CRM Android app: Broadcast list" loading="lazy" data-zoom>
+        <img src="/projects/duzi-crm/duzi-crm-mobile-broadcast-new.jpg" alt="Duzi CRM Android app: New broadcast in three steps" loading="lazy" data-zoom>
+        <img src="/projects/duzi-crm/duzi-crm-mobile-knowledge.jpg" alt="Duzi CRM Android app: AI knowledge base" loading="lazy" data-zoom>
+        <img src="/projects/duzi-crm/duzi-crm-mobile-dashboard.jpg" alt="Duzi CRM Android app: Sales from chat dashboard" loading="lazy" data-zoom>
+        <img src="/projects/duzi-crm/duzi-crm-mobile-analytics.jpg" alt="Duzi CRM Android app: Messaging analytics" loading="lazy" data-zoom>
+        <img src="/projects/duzi-crm/duzi-crm-mobile-customers.jpg" alt="Duzi CRM Android app: Customer list" loading="lazy" data-zoom>
+        <img src="/projects/duzi-crm/duzi-crm-mobile-login.jpg" alt="Duzi CRM Android app: Login" loading="lazy" data-zoom>
       </div>
     </div>
 
